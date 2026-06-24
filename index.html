@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GIFT 運用コンソール 画面紹介</title>
+<style>
+  :root{
+    --ink:#0b1a2b;
+    --ink-2:#1d2a3f;
+    --paper:#f6f3ec;
+    --paper-2:#ffffff;
+    --line:#d8d2c2;
+    --gold:#b8902f;
+    --muted:#5a6473;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic UI","Segoe UI",system-ui,sans-serif;
+    color:var(--ink);background:var(--paper);
+    line-height:1.7;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:48px 24px 80px;}
+  header.brand{
+    display:flex;align-items:flex-end;justify-content:space-between;
+    border-bottom:2px solid var(--ink);
+    padding-bottom:18px;margin-bottom:32px;
+  }
+  .brand-name{font-size:22px;font-weight:700;letter-spacing:.04em;}
+  .brand-name .mark{color:var(--gold);}
+  .brand-sub{font-size:12px;color:var(--muted);letter-spacing:.08em;}
+  h1{font-size:28px;margin:0 0 6px;font-weight:700;line-height:1.4;}
+  .lead{font-size:14px;color:var(--ink-2);margin:0 0 32px;}
+  .lead em{
+    font-style:normal;border-bottom:2px solid var(--gold);padding-bottom:1px;
+  }
+  .shot{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:8px;
+    margin:24px 0;padding:24px;
+  }
+  .shot .tag{
+    display:inline-block;font-size:11px;color:var(--gold);
+    border:1px solid var(--gold);padding:2px 10px;border-radius:999px;
+    letter-spacing:.06em;margin-bottom:8px;
+  }
+  .shot h2{font-size:18px;margin:0 0 4px;font-weight:700;}
+  .shot .desc{color:var(--ink-2);font-size:14px;margin:0 0 14px;}
+  .shot img{
+    width:100%;height:auto;display:block;
+    border:1px solid var(--line);border-radius:4px;
+  }
+  .note{
+    background:#fbf7ea;border-left:4px solid var(--gold);
+    padding:14px 18px;border-radius:4px;margin:24px 0 0;font-size:13px;
+  }
+  footer{margin-top:40px;color:var(--muted);font-size:12px;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="brand">
+    <div>
+      <div class="brand-name"><span class="mark">GIFT</span></div>
+      <div class="brand-sub">FORM SALES / 運用コンソール 画面紹介</div>
+    </div>
+    <div class="brand-sub">画面サンプル</div>
+  </header>
+
+  <h1>フォーム営業ツールの<em>5つの画面</em>をそのままお見せします。</h1>
+  <p class="lead">上に並ぶナビ（ダッシュボード／人間キュー／文面管理／除外先／設定）と、画面の右上に常時表示される赤い「全停止」ボタンが共通の枠です。</p>
+
+  <div class="shot">
+    <span class="tag">1 / 5　成績ダッシュボード</span>
+    <h2>送信→返信→アポ の数字を一目で。</h2>
+    <p class="desc">今日／今週／今月／累計を切替。アポ数を大きく表示。返信率も自動で算出。</p>
+    <img src="01-dashboard.png" alt="成績ダッシュボード" />
+  </div>
+
+  <div class="shot">
+    <span class="tag">2 / 5　人間キュー（人間バトンタッチ）</span>
+    <h2>自動で送れない案件を、理由別に並べる。</h2>
+    <p class="desc">画像認証（CAPTCHA）／読み取れない（unknown_field）／最終確認の3グループに分かれ、「送信／補完して送信／スキップ」を選べる。古い案件は自動でスキップ。</p>
+    <img src="02-queue.png" alt="人間キュー" />
+  </div>
+
+  <div class="shot">
+    <span class="tag">3 / 5　文面管理</span>
+    <h2>複数の文面を ON/OFF しながら、反応率を見比べる。</h2>
+    <p class="desc">差し込み変数（{{company}} など）入りの本文を登録。文面ごとに返信率を併記。AB配信は同じテーマで複数本 ON にするだけ。</p>
+    <img src="03-templates.png" alt="文面管理" />
+  </div>
+
+  <div class="shot">
+    <span class="tag">4 / 5　除外先</span>
+    <h2>送らない会社を、理由つきで登録しておく場所。</h2>
+    <p class="desc">既存顧客／競合／営業お断り表示あり、など。ここに載っているドメインへは絶対に送らない。</p>
+    <img src="04-suppression.png" alt="除外先" />
+  </div>
+
+  <div class="shot">
+    <span class="tag">5 / 5　送信ペース設定</span>
+    <h2>送信の間隔・1日の上限・送る時間帯。</h2>
+    <p class="desc">1日の上限は最大200件（安全のため200を超える値は設定できない）。送信間隔はランダムに待ち時間を入れる。</p>
+    <img src="05-settings.png" alt="送信ペース設定" />
+  </div>
+
+  <div class="note">
+    <strong>表示中のデータはすべてデモ用</strong>（example.jp の架空の会社名）です。実際の取引先・既存顧客の情報は含まれていません。試運転は法務（プライバシーポリシーの弁護士チェック）が済んだ後に始めます。
+  </div>
+
+  <footer>GIFT FORM SALES — 画面紹介ページ</footer>
+
+</div>
+</body>
+</html>
